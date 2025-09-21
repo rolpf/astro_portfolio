@@ -1,0 +1,19 @@
+---
+import About from "./About.astro"
+import Link from "./Link.astro"
+import WorkButton from "./WorkButton.astro"
+import Divider from "./Divider.astro"
+---
+
+<section>
+    <div class="my-auto mx-auto w-4/5 max-w-screen-4xl flex flex-col">
+        <img src="https://cdn.picrew.me/shareImg/org/202509/1689727_vo7tRw3L.png" class="h-48 w-48 my-2 p-1 bg-gradient-to-r from-violet-400 to-pink-300"></img>
+        <WorkButton />
+        <h1 class="mt-4">rolpf</h1>
+        <p class="home-subtitle mb-6">web developer</p>
+        <Link text="rolpf.dev@gmail.com" link="mailto:rolpf.dev@gmail.com" />
+        <Link text="github.com/rolpf" link="https://github.com/rolpf" />
+        <Divider />
+        <About />
+    </div>
+</section>

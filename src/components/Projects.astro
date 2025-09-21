@@ -1,0 +1,13 @@
+---
+import Project from "./Project.astro"
+import json from "../data/projects.json"
+---
+
+<section id="projects-section">
+    <div class="my-auto mx-auto w-4/5 max-w-screen-4xl">
+    <h2>Projects</h2>
+{json.map((project) => (
+<Project name={project.name} description={project.description} tools={project.tools} />
+))}
+</div>
+</section>

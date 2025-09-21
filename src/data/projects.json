@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Christine Vogondy's Website",
+    "description": "A wordpress website made with PHP and Laravel for a swiss alpinist during studies",
+    "image": "",
+    "link": "",
+    "tools": [
+      { "name": "PHP" },
+      { "name": "Laravel" },
+      { "name": "TailwindCSS" }
+    ]
+  },
+  {
+    "name": "Kraoki's website",
+    "description": "A showcase website to inform people about Kraoki's twitch streaming activities",
+    "image": "",
+    "link": "https://kraoki.fr",
+    "tools": [
+      { "name": "Javascript" },
+      { "name": "ReactJS" },
+      { "name": "TailwindCSS" },
+      { "name": "Figma" },
+      { "name": "Github" }
+    ]
+  },
+  {
+    "name": "This portfolio",
+    "description": "A single page web developer portfolio to learn about Astro",
+    "image": "",
+    "link": "",
+    "tools": [
+      { "name": "Javascript" },
+      { "name": "Astro" },
+      { "name": "TailwindCSS" }
+    ]
+  }
+]

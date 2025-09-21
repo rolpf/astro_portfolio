@@ -1,0 +1,53 @@
+---
+import MainLayout from '../layouts/MainLayout.astro'
+import Link from "../components/Link.astro"
+import Divider from "../components/Divider.astro"
+---
+
+<MainLayout>
+    <section>
+        <div class="my-auto mx-auto w-4/5 max-w-screen-4xl flex flex-col">
+            <h2>Resume</h2>
+            <h3>Education</h3>
+            <ol class="relative border-s border-gray-200 dark:border-gray-700">                  
+                <li class="mb-10 ms-4">
+                    <div class="absolute w-3 h-3 bg-dark-700 rounded-full mt-1.5 -start-1.5 border border-white"></div>
+                    <time class="mb-1 text-sm font-normal leading-none text-dark-900">2025</time>
+                    <p class="block-subtitle font-semibold text-dark-900">Application UI code in Tailwind CSS</p>
+                    <p class="mb-4 text-base font-normal text-dark-900">Get access to over 20+ pages including a dashboard layout, charts, kanban board, calendar, and pre-order E-commerce & Marketing pages.</p>
+                </li>
+                <li class="mb-10 ms-4">
+                    <div class="absolute w-3 h-3 bg-dark-700 rounded-full mt-1.5 -start-1.5 border border-white"></div>
+                    <time class="mb-1 text-sm font-normal leading-none text-dark-900">March 2022</time>
+                    <p class="block-subtitle font-semibold text-dark-900">Marketing UI design in Figma</p>
+                    <p class="text-base font-normal text-dark-900">All of the pages and components are first designed in Figma and we keep a parity between the two versions even as we update the project.</p>
+                </li>
+                <li class="ms-4">
+                    <div class="absolute w-3 h-3 bg-dark-700 rounded-full mt-1.5 -start-1.5 border border-white"></div>
+                    <time class="mb-1 text-sm font-normal leading-none text-dark-900">July 2018</time>
+                    <p class="block-subtitle font-semibold text-dark-900">Highschool Diploma</p>
+                    <p class="text-base font-normal text-dark-900">Highschool diploma in science with Math specialty</p>
+                </li>
+            </ol>
+            <h3>Experiences</h3>
+            <ol class="relative border-s border-gray-200 dark:border-gray-700">                  
+                <li class="mb-10 ms-4">
+                    <div class="absolute w-3 h-3 bg-dark-700 rounded-full mt-1.5 -start-1.5 border border-white"></div>
+                    <time class="mb-1 text-sm font-normal leading-none text-dark-900">June 2022 to December 2024</time>
+                    <p class="block-subtitle font-semibold text-dark-900">Product Owner</p>
+                    <p class="mb-4 text-base font-normal text-dark-900">Product Owner with an agile dev team using <b>SCRUM</b>. Working on projects related to blog websites, including user experience, SEO, ads, accessibility.</p>
+                </li>
+            </ol>
+
+            <Divider />
+
+            <h3>Links</h3>
+            <Link text="rolpf.dev@gmail.com" link="mailto:rolpf.dev@gmail.com" />
+            <Link text="github.com/rolpf" link="https://github.com/rolpf" />
+        </div>
+    </section>
+
+    <div class="absolute bottom-2 right-2 fixed">
+    <p class="text-light-100 text-sm bg-gradient-to-r from-violet-400 to-pink-300 rounded-lg py-2.5 text-center ring-2 ring-inset ring-light-100/15 mr-auto px-4 md:px-5 py-1.5">looking for work opportunities</p>
+    </div>
+</MainLayout>

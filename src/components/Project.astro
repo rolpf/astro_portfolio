@@ -1,0 +1,16 @@
+---
+const { name, description, tools } = Astro.props;
+---
+
+<div class="flex flex-row rounded-xl shadow-md hover:shadow-lg m-2 p-4 ring-2 ring-inset ring-light-300/15">
+    <img src="https://dummyimage.com/200x150/000/fff" />
+    <div class="ml-8 flex flex-col align-middle">
+        <p class="block-subtitle">{name}</p>
+        <p>{description}</p>
+        <div class="mt-4 flex flex-row">
+            {tools.map((tool) => (
+                <p class="text-light-100 text-sm bg-gradient-to-r from-violet-400 to-pink-300 rounded-lg py-2.5 text-center ring-2 ring-inset ring-white/15 mr-2 px-4 md:px-6">{tool.name}</p>
+            ))}
+        </div>
+    </div>
+</div>

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Javascript",
+    "type": "dev",
+    "description": "",
+    "img": ""
+  },
+  {
+    "name": "ReactJS",
+    "type": "dev",
+    "description": "Most of my projects are built with React",
+    "img": ""
+  },
+  {
+    "name": "Astro",
+    "type": "dev",
+    "description": "Used to build this website",
+    "img": ""
+  },
+  {
+    "name": "PHP",
+    "type": "dev",
+    "description": "Used for back-end development and database integration",
+    "img": ""
+  },
+  {
+    "name": "Laravel",
+    "type": "dev",
+    "description": "Used for back-end development and database integration",
+    "img": ""
+  },
+  {
+    "name": "TailwindCSS",
+    "type": "dev",
+    "description": "My favorite way to style websites, used for all my projects including this portfolio",
+    "img": ""
+  },
+  {
+    "name": "Github",
+    "type": "integration",
+    "description": "",
+    "img": ""
+  },
+  {
+    "name": "SQL",
+    "type": "database",
+    "description": "",
+    "img": ""
+  },
+  {
+    "name": "MongoDB",
+    "type": "database",
+    "description": "",
+    "img": ""
+  },
+  {
+    "name": "Figma",
+    "type": "design",
+    "description": "",
+    "img": ""
+  }
+]
